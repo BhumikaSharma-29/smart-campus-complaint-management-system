@@ -8,20 +8,20 @@ dotenv.config()
 
 const users = [
   {
-    name: 'Demo Student',
-    email: 'student@galgotiacollege.edu',
+    name: 'Demo Bhumika',
+    email: 'Bhumika@galgotiacollege.edu',
     password: 'student123',
     role: 'Student',
   },
   {
     name: 'Demo Mentor',
-    email: 'mentor@galgotiacollege.edu',
+    email: 'Satinderpal@galgotiacollege.edu',
     password: 'mentor123',
     role: 'Mentor',
   },
   {
     name: 'Demo HOD',
-    email: 'hod@galgotiacollege.edu',
+    email: 'Vinitkumar@galgotiacollege.edu',
     password: 'hod123',
     role: 'HOD',
   },
