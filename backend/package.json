@@ -1,0 +1,11 @@
+
+{
+  "name": "smart-campus-backend",
+  "version": "1.0.0",
+  "description": "Smart Campus Complaint Management System Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  }
+}
