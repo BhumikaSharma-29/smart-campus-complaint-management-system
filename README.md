@@ -49,4 +49,4 @@ Smart-Campus-Complaint-Management-System/
 5. Start the backend and frontend servers.
 
 ## Developed By
-Bhumika Sharma
+Bhumika Sharma, Ayush Kumar Sharma
